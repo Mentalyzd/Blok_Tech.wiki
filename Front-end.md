@@ -1,5 +1,5 @@
 # Front-end Week 1: Progressive Enhancement Findings
-
+Progressive Enhancement is een design methode dat zegt dat een product door zoveel mogelijk mensen beschikbaar moet zijn. Het zou niet moeten uitmaken of je bijvoorbeeld een website bezoekt met Windows 95 of met een Android telefoon. 
 
 
 
