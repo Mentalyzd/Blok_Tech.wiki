@@ -15,6 +15,7 @@ Voor het concept zat ik te denken aan een matching app die personen match die op
 - Er moet gefilterd kunnen worden
 - Personen moeten een account aan kunnen maken
 - Gebruikers moeten persoonlijke informatie toe kunnen voegen
+- Functie om te chatten met een match
 
 ### **Concept/Target Audience**
 
